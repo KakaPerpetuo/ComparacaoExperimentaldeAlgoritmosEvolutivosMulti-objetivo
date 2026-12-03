@@ -3,8 +3,8 @@ import numpy as np
 from scipy.spatial.distance import cdist
 from pymoo.indicators.hv import HV
 
-# Ponto de referencia usado no calculo do hipervolume
-REF_POINT = np.array([1.0, 1.0])
+# Ponto de referencia usado no calculo do hipervolume (domina estritamente P* em ZDT1-ZDT4)
+REF_POINT = np.array([1.1, 1.1])
 
 
 def gd(Q, P_star):
