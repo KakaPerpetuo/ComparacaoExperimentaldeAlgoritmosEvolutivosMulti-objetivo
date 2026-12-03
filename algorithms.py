@@ -52,5 +52,9 @@ def run_algorithm(name, problem_name, seed):
         F = base.evaluate(res.pop.get("X"))
     else:
         raise ValueError(f"Algoritmo desconhecido: {name}")
+    
+    n_eval = res.algorithm.evaluator.n_eval
+    assert n_eval == 25000, f"Orçamento inválido para {name}: {n_eval} != 25000"
+    return _nondominated(F), n_eval
 
     return _nondominated(F), res.algorithm.evaluator.n_eval

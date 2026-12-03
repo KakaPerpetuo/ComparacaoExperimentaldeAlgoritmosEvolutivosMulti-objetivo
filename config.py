@@ -12,8 +12,8 @@ N_RUNS = 30
 # Tamanho da populacao de cada algoritmo
 POP_SIZE = {"nsga2": 100, "spea2": 100, "gaws": 100}
 
-# Numero de geracoes de cada algoritmo
-N_GEN = {"nsga2": 250, "spea2": 400, "gaws": 250}
+# Numero de geracoes de cada algoritmo (100 ind * 250 ger = 25.000 avaliacoes)
+N_GEN = {"nsga2": 250, "spea2": 250, "gaws": 250}
 
 # Pesos da soma ponderada usada pelo GA-WS (um peso por objetivo)
 WS_WEIGHTS = (0.5, 0.5)
